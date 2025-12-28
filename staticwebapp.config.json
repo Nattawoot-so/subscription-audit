@@ -1,0 +1,38 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": ["/_next/*", "/images/*", "/*.ico", "/*.png", "/*.jpg", "/*.svg"]
+  },
+  "routes": [
+    {
+      "route": "/dashboard/*",
+      "rewrite": "/dashboard/index.html"
+    },
+    {
+      "route": "/upload",
+      "rewrite": "/upload/index.html"
+    },
+    {
+      "route": "/pricing",
+      "rewrite": "/pricing/index.html"
+    },
+    {
+      "route": "/login",
+      "rewrite": "/login/index.html"
+    },
+    {
+      "route": "/results/*",
+      "rewrite": "/results/[id]/index.html"
+    }
+  ],
+  "globalHeaders": {
+    "X-Frame-Options": "DENY",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "mimeTypes": {
+    ".json": "application/json",
+    ".woff2": "font/woff2",
+    ".woff": "font/woff"
+  }
+}
